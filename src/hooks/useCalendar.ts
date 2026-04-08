@@ -7,7 +7,7 @@ import {
   subMonths,
   isSameDay,
 } from '../utils/calendarUtils';
-import type { CalendarWeek, Note } from '../utils/calendarUtils';
+import type { Note } from '../utils/calendarUtils';
 
 const STORAGE_KEY = 'wall-calendar-notes-v3';
 

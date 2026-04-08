@@ -1,4 +1,4 @@
-import React, { useState, useRef, useCallback } from 'react';
+import React, { useState, useRef } from 'react';
 import { motion, AnimatePresence } from 'framer-motion';
 import { ChevronLeft, ChevronRight, Plus, Trash2, Pin, PinOff, X, Check, Edit3, Calendar } from 'lucide-react';
 import { useCalendar } from '../hooks/useCalendar';
@@ -10,7 +10,6 @@ import {
   isSameDay,
   formatRangeDisplay,
   getDaysCount,
-  generateId,
 } from '../utils/calendarUtils';
 import type { Note } from '../utils/calendarUtils';
 
